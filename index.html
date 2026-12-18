@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Praahna V — AI and Data Science student, engineering projects and technical skills."><title>Praahna V | Portfolio</title><style>body{margin:0;background:#f0f5ff}
+#pv-home{--ink:#19233f;--dim:#56637d;--accent:#5244aa;--light:#f2f0fc;font-family:Inter,Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 100% 0%,#dcd3fb,transparent 45%),linear-gradient(150deg,#f0f5ff,#faf9ff 54%,#e9e4fa);border-radius:22px;overflow:hidden;line-height:1.55}
+#pv-home *{box-sizing:border-box}
+#pv-home a{text-decoration:none;color:inherit}
+#pv-home nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:23px 5%}
+#pv-home .brand{font-size:21px;font-weight:800;letter-spacing:-1px}
+#pv-home .navlinks{display:flex;align-items:center;flex-wrap:wrap;gap:20px;font-size:14px;font-weight:600}
+#pv-home button,#pv-home .btn{appearance:none;display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:10px;background:#5244aa;color:#fff;font-size:14px;font-weight:700;font-family:inherit;min-height:44px;padding:12px 19px;cursor:pointer}
+#pv-home button:hover,#pv-home .btn:hover{filter:brightness(1.13)}
+#pv-home button:focus-visible,#pv-home a:focus-visible{outline:3px solid #9185ed;outline-offset:4px}
+#pv-home main{padding:0 5% 45px;max-width:1200px;margin:auto}
+#pv-home .hero{display:grid;grid-template-columns:1fr 175px;align-items:center;gap:24px;border-radius:24px;padding:clamp(24px,5vw,54px);background:radial-gradient(ellipse at 100% 0,#6257aa,transparent 60%),linear-gradient(135deg,#151f39,#332965);color:white}
+#pv-home h1{font-size:clamp(44px,8vw,82px);letter-spacing:-.065em;line-height:1.05;margin:0 0 18px;font-weight:800}
+#pv-home .headline{font-size:clamp(19px,3vw,26px);font-weight:600;line-height:1.25;max-width:570px;color:#e0dcff;margin:0 0 14px}
+#pv-home .summary{font-size:16px;color:#d5daee;max-width:650px;margin:14px 0 20px}
+#pv-home .location{font-size:14px;color:#d5daee;margin-top:16px}
+#pv-home .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+#pv-home .hero .btn{background:white;color:#332965}
+#pv-home .hero button{background:#ffffff24;color:white}
+#pv-home .year{background:#ffffff13;border-radius:22px;padding:26px 18px;text-align:center}
+#pv-home .year span{font-size:44px;display:block;font-weight:800;letter-spacing:-2px}
+#pv-home .year small{display:block;font-size:13px;color:#d6d0f0}
+#pv-home section{padding-top:44px;scroll-margin-top:22px}
+#pv-home h2{font-size:28px;letter-spacing:-1px;line-height:1.2;margin:0 0 20px}
+#pv-home h3{font-size:19px;line-height:1.35;margin:0 0 8px;letter-spacing:-.35px}
+#pv-home .project{background:#ffffffc9;padding:25px;border-radius:18px;margin-bottom:14px}
+#pv-home .project p,#pv-home .edu p,#pv-home .skill p{margin:8px 0;color:var(--dim);font-size:15px}
+#pv-home .project .meta{font-size:14px;color:#6658aa;margin-bottom:12px;font-weight:600}
+#pv-home .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
+#pv-home .tags span{padding:6px 11px;background:#edeafd;border-radius:7px;color:#4a3d93;font-size:12px;font-weight:600}
+#pv-home .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+#pv-home .skill{background:#ffffffb5;padding:22px;border-radius:17px}
+#pv-home .skill h3{color:#4b4590;font-size:17px}
+#pv-home .edu{background:#ffffffc9;border-radius:18px;padding:24px;margin-bottom:12px;display:grid;grid-template-columns:1fr auto;gap:18px}
+#pv-home .edu .date{font-size:14px;font-weight:600;color:#6456a2}
+#pv-home .extra{background:#ffffffbd;padding:23px;border-radius:18px}
+#pv-home .extra ul{margin:8px 0;padding-left:20px;color:var(--dim);font-size:15px}
+#pv-home .extra li{margin:8px 0}
+#pv-home .contact{margin-top:42px;padding:32px;background:linear-gradient(120deg,#1c2849,#59449a);border-radius:20px;color:white;text-align:center}
+#pv-home .contact p{margin:0 0 22px;color:#e3ddf9}
+#pv-home .contact h2{margin-bottom:10px}
+#pv-home .contact .btn{background:white;color:#332965}
+#pv-home footer{text-align:center;padding:0 20px 24px;font-size:13px;color:#68647d}
+#pv-export{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:14px Arial,sans-serif;padding:14px 0}
+#pv-export button{border:0;background:#eae7fa;color:#483a8b;font-weight:600;border-radius:8px;padding:11px 14px;cursor:pointer}
+#pv-source{width:100%;min-height:180px;font:12px monospace;resize:vertical;padding:12px}
+@media(max-width:590px){
+#pv-home .hero{grid-template-columns:1fr}
+#pv-home .year{text-align:left;padding:12px 18px;display:flex;align-items:center;gap:12px}
+#pv-home .year span{font-size:25px}
+#pv-home .skills{grid-template-columns:1fr}
+#pv-home .edu{grid-template-columns:1fr;gap:4px}
+#pv-home .navlinks{gap:13px;font-size:13px}
+}
+@media print{
+@page{size:A4;margin:13mm}
+body{background:white!important;margin:0!important}
+#pv-export,#pv-home nav,#pv-home .actions,#pv-home .contact,#pv-home footer{display:none!important}
+#pv-home{background:none;color:black;line-height:1.35;border-radius:0}
+#pv-home main{padding:0;max-width:none}
+#pv-home .hero{display:block;background:none;color:black;border-radius:0;padding:0}
+#pv-home h1{font-size:26pt;letter-spacing:0;margin:0 0 8px}
+#pv-home .headline,#pv-home .summary,#pv-home .location{color:black;font-size:11pt;margin:5px 0}
+#pv-home .year{display:none}
+#pv-home section{padding-top:14px}
+#pv-home h2{font-size:14pt;margin-bottom:8px;letter-spacing:0}
+#pv-home h3,#pv-home .skill h3{font-size:11pt;color:black;margin-bottom:4px}
+#pv-home .project,#pv-home .skill,#pv-home .edu,#pv-home .extra{background:none;padding:0;margin:0 0 8px;border-radius:0;break-inside:avoid}
+#pv-home .skills,#pv-home .edu{display:block}
+#pv-home .project p,#pv-home .skill p,#pv-home .edu p,#pv-home .extra li,#pv-home .project .meta,#pv-home .edu .date{color:black;font-size:10pt;margin:3px 0}
+#pv-home .tags span{background:none;padding:0;font-size:10pt;color:black}
+#pv-home .tags{margin:4px 0;gap:10px}
+}
+</style></head><body><div id="pv-home" data-app-block-stream-enter="">
+<nav>
+<a class="brand" href="#pv-top">Praahna.</a>
+<div class="navlinks" data-app-block-stream-enter="">
+<a data-app-block-stream-enter="" href="#pv-projects">Projects</a>
+<a data-app-block-stream-enter="" href="#pv-skills">Skills</a>
+<a data-app-block-stream-enter="" href="#pv-education">Education</a>
+<button data-action="print" data-app-block-stream-enter="">Save PDF</button>
+</div>
+</nav>
+<main id="pv-top" data-app-block-stream-enter="">
+<header class="hero" data-app-block-stream-enter="">
+<div data-resume="">
+<h1>Praahna V</h1>
+<p class="headline" data-app-block-stream-enter="">Artificial Intelligence &amp; Data Science Student</p>
+<p class="summary" data-app-block-stream-enter="">An aspiring technology professional passionate about building practical, data-driven solutions. Combining a foundation in programming, artificial intelligence and software development with hands-on academic projects.</p>
+<div class="location" data-app-block-stream-enter="">Bengaluru, India · BGS College of Engineering and Technology</div>
+<div class="actions" data-app-block-stream-enter="">
+<a class="btn" target="_blank" rel="noopener noreferrer" data-app-block-stream-enter="" href="https://www.linkedin.com/in/v-praahna-505212444/">LinkedIn</a>
+<button data-action="resume" data-app-block-stream-enter="">Download ATS Resume</button>
+</div>
+</div>
+<div class="year" data-app-block-stream-enter=""><span data-app-block-stream-enter="">2029</span><small data-app-block-stream-enter="">Expected graduation</small></div>
+</header>
+<section id="pv-projects" data-resume="" data-app-block-stream-enter="">
+<h2>Selected Projects</h2>
+<article class="project" data-app-block-stream-enter="">
+<h3>ByteBite — Food Ordering and Billing System</h3>
+<div class="meta" data-app-block-stream-enter="">Java mini project · 2026</div>
+<p data-app-block-stream-enter="">Collaborated on a multi-restaurant web application supporting food ordering, itemized billing, coupon validation and restaurant administration. The project demonstrates delivery-radius checking and transparent checkout calculations with simulated payment options.</p>
+<div class="tags" data-app-block-stream-enter=""><span>Java</span><span>HTML</span><span data-app-block-stream-enter="">CSS</span><span data-app-block-stream-enter="">JavaScript</span><span data-app-block-stream-enter="">PostgreSQL</span><span data-app-block-stream-enter="">Docker</span><span data-app-block-stream-enter="">Render</span></div>
+</article>
+<article class="project" data-app-block-stream-enter="">
+<h3>AI-Based Solar Powered Water Desalination</h3>
+<div class="meta" data-app-block-stream-enter="">Engineering academic project · 2026</div>
+<p data-app-block-stream-enter="">Explored a sustainable purification system combining solar energy, water-quality sensors and machine learning classification. Designed an approach for real-time water-quality monitoring and prediction.</p>
+<div class="tags" data-app-block-stream-enter=""><span>AI / ML</span><span data-app-block-stream-enter="">IoT</span><span data-app-block-stream-enter="">ESP32</span><span data-app-block-stream-enter="">Sensor Data</span></div>
+</article>
+<article class="project" data-app-block-stream-enter="">
+<h3>Cybersecurity Awareness Platform</h3>
+<div class="meta" data-app-block-stream-enter="">Community project · 2026</div>
+<p data-app-block-stream-enter="">Designed a proposed web platform to help users recognize phishing attempts, digital arrest scams and malicious applications through indicative risk scoring, suspicious URL checks and educational guidance.</p>
+<div class="tags" data-app-block-stream-enter=""><span>Cybersecurity</span><span data-app-block-stream-enter="">Web Development</span><span data-app-block-stream-enter="">Rule-Based Analysis</span></div>
+</article>
+</section>
+<section id="pv-skills" data-resume="" data-app-block-stream-enter="">
+<h2>Technical Skills</h2>
+<div class="skills" data-app-block-stream-enter="">
+<div class="skill"><h3>Programming</h3><p>Python, Java, C, Object-Oriented Programming, Data Structures</p></div>
+<div class="skill" data-app-block-stream-enter=""><h3>AI &amp; Data Science</h3><p data-app-block-stream-enter="">Machine Learning fundamentals, Data Analysis, Statistics, Database Systems</p></div>
+<div class="skill" data-app-block-stream-enter=""><h3>Web Development</h3><p data-app-block-stream-enter="">HTML, CSS, JavaScript, SQL, PostgreSQL</p></div>
+<div class="skill" data-app-block-stream-enter=""><h3>Project Technologies</h3><p data-app-block-stream-enter="">ESP32, IoT sensors, Docker, Render, cloud-hosted databases</p></div>
+</div>
+</section>
+<section id="pv-education" data-resume="" data-app-block-stream-enter="">
+<h2>Education</h2>
+<div class="edu" data-app-block-stream-enter="">
+<div><h3>B.E. — Artificial Intelligence with Data Science</h3><p data-app-block-stream-enter="">BGS College of Engineering and Technology, Bengaluru</p><p data-app-block-stream-enter="">Relevant coursework: programming, statistics, machine learning fundamentals and database systems.</p></div>
+<div class="date" data-app-block-stream-enter="">2025–2029 (Expected)</div>
+</div>
+<div class="edu" data-app-block-stream-enter=""><div><h3>12th Standard — PCMB</h3><p data-app-block-stream-enter="">Sri Chaitanya PU, Bengaluru</p></div><div class="date" data-app-block-stream-enter="">2025</div></div>
+<div class="edu" data-app-block-stream-enter=""><div data-app-block-stream-enter=""><h3>10th Standard</h3><p>Nirmala Rani High School</p></div><div class="date" data-app-block-stream-enter="">2023</div></div>
+</section>
+<section data-resume="" data-app-block-stream-enter="">
+<h2>Leadership &amp; Activities</h2>
+<div class="extra" data-app-block-stream-enter="">
+<ul>
+<li>Participated in Ethical Hacking and Java Coding clubs.</li>
+<li data-app-block-stream-enter="">Served as Class Representative and participated in inter-school sports.</li>
+<li data-app-block-stream-enter="">Languages: English, Kannada and Hindi.</li>
+</ul>
+</div>
+</section>
+<div class="contact" data-app-block-stream-enter="">
+<h2>Let's connect.</h2>
+<p>Open to learning opportunities, internships and collaborative technology projects.</p>
+<a class="btn" target="_blank" rel="noopener noreferrer" data-app-block-stream-enter="" href="https://www.linkedin.com/in/v-praahna-505212444/">Connect on LinkedIn</a>
+</div>
+</main>
+<footer data-app-block-stream-enter="">Praahna V · Bengaluru, India</footer>
+</div><script>(function init(root){
+function download(filename,content,type){
+const link=document.createElement('a');
+const url=URL.createObjectURL(new Blob([content],{type:type}));
+link.href=url;link.download=filename;
+document.body.appendChild(link);link.click();link.remove();
+setTimeout(function(){URL.revokeObjectURL(url)},2000);
+}
+root.querySelector('[data-action="print"]').addEventListener('click',function(){window.print()});
+root.querySelector('[data-action="resume"]').addEventListener('click',function(){
+const sections=Array.from(root.querySelectorAll('[data-resume]')).map(function(el){
+const copy=el.cloneNode(true);
+copy.querySelectorAll('.actions').forEach(function(a){a.remove()});
+return copy.textContent.trim().replace(/\n{3,}/g,'\n\n');
+});
+download('Praahna_V_Resume.txt',sections.join('\n\n')+'\n\nLinkedIn: https://www.linkedin.com/in/v-praahna-505212444/\n','text/plain');
+});
+return download;
+})(document.getElementById("pv-home"));</script></body></html>
